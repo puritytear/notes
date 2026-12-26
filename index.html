@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2563eb">
+  <title>Notes</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <img src="./icon-192.png" width="50" height="50" alt="">
+    <h1>Notes</h1>
+    <span class="device">On this device</span>
+  </header>
+  <p id="offline" role="status" hidden>You are offline. Your notes are still here.</p>
+  <form>
+    <textarea aria-label="New note" placeholder="What’s on your mind?" rows="4" required></textarea>
+    <footer>
+      <small>⌘ / Ctrl + Enter to save</small>
+      <button><span aria-hidden="true">＋</span> Add note</button>
+    </footer>
+  </form>
+  <p id="error" role="alert" hidden></p>
+  <h2>My notes <output>0</output></h2>
+  <ol aria-label="My notes"></ol>
+  <section id="empty">
+    <div class="paper" aria-hidden="true"></div>
+    <strong>No notes yet</strong>
+    <p>Write your first note above.</p>
+  </section>
+</main>
+</body>
+</html>
